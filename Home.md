@@ -21,4 +21,4 @@ To install move the file calc80 to /usr/local/bin/.
 Patrik Wallander 2015-01-07
 
 A screenshot:
-
+![](screenshot.png)
